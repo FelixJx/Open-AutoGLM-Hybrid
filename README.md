@@ -307,3 +307,4 @@ Open-AutoGLM-Hybrid/
 ---
 
 **Made with ❤️ for mobile automation**
+# AutoGLM Helper APK Build Trigger
